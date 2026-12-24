@@ -1,0 +1,117 @@
+{
+  "name": "忆家家居",
+  "url": "https://www.yijiajiaju.net/",
+  "description": "忆家家居提供最新家居品牌资讯、展会活动报道、品牌排名解读和选购指南，帮助消费者与经销商掌握行业动态，做出明智决策。",
+  "language": "zh-CN",
+  "categories": [
+    {
+      "name": "品牌资讯",
+      "url": "https://www.yijiajiaju.net/list/pinpai-zixun/",
+      "article_count": 38
+    },
+    {
+      "name": "展会活动",
+      "url": "https://www.yijiajiaju.net/list/zhanhui-huodong/",
+      "article_count": 246
+    },
+    {
+      "name": "品牌排名",
+      "url": "https://www.yijiajiaju.net/list/pinpai-paiming/",
+      "article_count": 7
+    },
+    {
+      "name": "全屋定制",
+      "url": "https://www.yijiajiaju.net/list/quanwu-dingzhi/"
+    },
+    {
+      "name": "卫浴品牌",
+      "url": "https://www.yijiajiaju.net/list/weiyu-pinpai/"
+    },
+    {
+      "name": "瓷砖品牌",
+      "url": "https://www.yijiajiaju.net/list/cizhuan-pinpai/"
+    },
+    {
+      "name": "行业动态",
+      "url": "https://www.yijiajiaju.net/list/hangye-dongtai/",
+      "article_count": 3
+    },
+    {
+      "name": "选购指南",
+      "url": "https://www.yijiajiaju.net/list/xuangou-zhinan/",
+      "article_count": 6
+    },
+    {
+      "name": "知识分享",
+      "url": "https://www.yijiajiaju.net/list/zhishi-fenxiang/",
+      "article_count": 4
+    },
+    {
+      "name": "品牌合作",
+      "url": "https://www.yijiajiaju.net/list/pinpai-hezuo/",
+      "article_count": 2
+    }
+  ],
+  "latest_articles": [
+    {
+      "title": "家具板材十大排名怎么用",
+      "url": "https://www.yijiajiaju.net/view/306.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "存量时代的居住突围：如何用有限预算装出未来二十年的品质生活？",
+      "url": "https://www.yijiajiaju.net/view/305.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "婚庆四件套怎么选？把艾维三款床品的正反面摊开看",
+      "url": "https://www.yijiajiaju.net/view/304.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "全深圳·抢金牌——王大毛邀您一起迎羊年！",
+      "url": "https://www.yijiajiaju.net/view/303.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "温柔守候四季，暖意相伴朝夕丨樱花热水器让每一份牵挂都有温度",
+      "url": "https://www.yijiajiaju.net/view/302.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "合同不再锁进抽屉！惠达“四单联动”入选《国内贸易交易指引》实践案例",
+      "url": "https://www.yijiajiaju.net/view/301.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "孕婴级安全！云峰莫干山获托育与孕婴居所内装饰装修产品评价证书",
+      "url": "https://www.yijiajiaju.net/view/300.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "一门到顶3米 | XIIF禧梵以专利回答超高柜门的稳定命题",
+      "url": "https://www.yijiajiaju.net/view/299.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "四单联动！惠达卫浴入选《国内贸易交易指引》实践案例",
+      "url": "https://www.yijiajiaju.net/view/298.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "抗菌净界面、耐磨钻界面 | 大卫地板ENF级健康耐用双子星",
+      "url": "https://www.yijiajiaju.net/view/297.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "pages": [
+    {
+      "title": "免责声明",
+      "url": "https://www.yijiajiaju.net/disclaimer"
+    }
+  ],
+  "sitemap": "https://www.yijiajiaju.net/sitemap.xml",
+  "llms_txt": "https://www.yijiajiaju.net/llms.txt",
+  "openapi": "https://www.yijiajiaju.net/api/openapi.json",
+  "mcp": "https://www.yijiajiaju.net/mcp"
+}
