@@ -7,7 +7,7 @@
     {
       "name": "品牌资讯",
       "url": "https://www.yijiajiaju.net/list/pinpai-zixun/",
-      "article_count": 38
+      "article_count": 40
     },
     {
       "name": "展会活动",
@@ -54,6 +54,16 @@
   ],
   "latest_articles": [
     {
+      "title": "石家庄消费者在欧派门店下单定制橱柜，后发现是低价子品牌“菲思卡尔” 未复尺未排产要求退款遭拒",
+      "url": "https://www.yijiajiaju.net/view/308.html",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "从熟人介绍到一键下单：家居服务线上化的13年",
+      "url": "https://www.yijiajiaju.net/view/307.html",
+      "date": "2026-12-25"
+    },
+    {
       "title": "家具板材十大排名怎么用",
       "url": "https://www.yijiajiaju.net/view/306.html",
       "date": "2026-12-24"
@@ -92,22 +102,16 @@
       "title": "一门到顶3米 | XIIF禧梵以专利回答超高柜门的稳定命题",
       "url": "https://www.yijiajiaju.net/view/299.html",
       "date": "2026-12-24"
-    },
-    {
-      "title": "四单联动！惠达卫浴入选《国内贸易交易指引》实践案例",
-      "url": "https://www.yijiajiaju.net/view/298.html",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "抗菌净界面、耐磨钻界面 | 大卫地板ENF级健康耐用双子星",
-      "url": "https://www.yijiajiaju.net/view/297.html",
-      "date": "2026-12-24"
     }
   ],
   "pages": [
     {
       "title": "免责声明",
       "url": "https://www.yijiajiaju.net/disclaimer"
+    },
+    {
+      "title": "帮助",
+      "url": "https://www.yijiajiaju.net/help"
     }
   ],
   "sitemap": "https://www.yijiajiaju.net/sitemap.xml",
