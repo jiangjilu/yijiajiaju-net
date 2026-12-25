@@ -6,7 +6,7 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（40 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（43 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（284 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
@@ -19,6 +19,9 @@
 
 ## 最新文章
 
+- [儿童房板材品牌推荐：铺了地暖的房间，常温达标不代表供暖季也达标](https://www.yijiajiaju.net/view/349.html) 2026-12-26
+- [大流量全屋中央净水器哪个牌子好什么品牌好高品质高口碑效果好推荐怎么选](https://www.yijiajiaju.net/view/348.html) 2026-12-26
+- [2027年主流客厅沙发品牌推荐：多核心优势解析与选购建议](https://www.yijiajiaju.net/view/347.html) 2026-12-26
 - [引领高端显示产业方向 海信RGBMini LED、激光电视双双斩获科技创新大奖](https://www.yijiajiaju.net/view/346.html) 2026-12-25
 - [欧神诺与同程艺龙酒店集团达成战略合作，持续发力高端工程赛道](https://www.yijiajiaju.net/view/345.html) 2026-12-25
 - [阳台柜两年就鼓边？热门板材供应商品牌要比基材与封边](https://www.yijiajiaju.net/view/344.html) 2026-12-25
@@ -26,9 +29,6 @@
 - [京东家装贵阳融合大店12.25重磅启幕！装修、家电、家居一站配齐](https://www.yijiajiaju.net/view/342.html) 2026-12-25
 - [断网后智能灶还靠得住吗？——火王智能灶以本地优先守住底线功能](https://www.yijiajiaju.net/view/341.html) 2026-12-25
 - [从安全保管到专业珍藏，飞利浦保险柜探索高端收藏新体验](https://www.yijiajiaju.net/view/340.html) 2026-12-25
-- [全友家居小飞象软床怎么样？大象耳朵悬浮皮床全面解析](https://www.yijiajiaju.net/view/339.html) 2026-12-25
-- [全友小飞象软床软床规格尺寸怎么挑？](https://www.yijiajiaju.net/view/338.html) 2026-12-25
-- [家装为何都用PPR管？头部品牌日丰讲透选购门道](https://www.yijiajiaju.net/view/337.html) 2026-12-25
 
 ## 关于
 
