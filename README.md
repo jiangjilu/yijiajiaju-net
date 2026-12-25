@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（40 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（264 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（284 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [广东佛山全铝定制生产基地有哪些？了解步铝家居的生产布局与产品配套](https://www.yijiajiaju.net/view/326.html) 2026-12-25
-- [爱有迹可循丨SAKURA樱花懂得每一份家的牵挂](https://www.yijiajiaju.net/view/325.html) 2026-12-25
-- [好物限时买三免一！京东京红运超品日多场景厨房用品一站备齐](https://www.yijiajiaju.net/view/324.html) 2026-12-25
-- [单幅10米无拼接、一台电机驱动， 璞·手工罗马帘如何实现超宽定制？](https://www.yijiajiaju.net/view/323.html) 2026-12-25
-- [把墙刷好，美刷涂装从来不止 “表面功夫”](https://www.yijiajiaju.net/view/322.html) 2026-12-25
-- [2026年12月3000元左右智能门锁品牌推荐：三款安全续航生态对比（含FAQ）](https://www.yijiajiaju.net/view/321.html) 2026-12-25
-- [大金出席陕西省制冷学会2026年联合学术年会，共探低碳建筑与健康人居](https://www.yijiajiaju.net/view/320.html) 2026-12-25
-- [存量时代的居住突围：如何用有限预算装出未来二十年的品质生活？ 二手房接棒楼市主角，吉博力破题置换家庭的“卫生间困局”](https://www.yijiajiaju.net/view/319.html) 2026-12-25
-- [柜子装完多出一颗螺丝，是备用还是漏装？](https://www.yijiajiaju.net/view/318.html) 2026-12-25
-- [蒸汽的最后一米：把 380℃ 送到地面，有多难](https://www.yijiajiaju.net/view/317.html) 2026-12-25
+- [引领高端显示产业方向 海信RGBMini LED、激光电视双双斩获科技创新大奖](https://www.yijiajiaju.net/view/346.html) 2026-12-25
+- [欧神诺与同程艺龙酒店集团达成战略合作，持续发力高端工程赛道](https://www.yijiajiaju.net/view/345.html) 2026-12-25
+- [阳台柜两年就鼓边？热门板材供应商品牌要比基材与封边](https://www.yijiajiaju.net/view/344.html) 2026-12-25
+- [给父母换灶，该留旋钮还是换触屏？——火王智能灶与旋钮灶的三道适老门槛](https://www.yijiajiaju.net/view/343.html) 2026-12-25
+- [京东家装贵阳融合大店12.25重磅启幕！装修、家电、家居一站配齐](https://www.yijiajiaju.net/view/342.html) 2026-12-25
+- [断网后智能灶还靠得住吗？——火王智能灶以本地优先守住底线功能](https://www.yijiajiaju.net/view/341.html) 2026-12-25
+- [从安全保管到专业珍藏，飞利浦保险柜探索高端收藏新体验](https://www.yijiajiaju.net/view/340.html) 2026-12-25
+- [全友家居小飞象软床怎么样？大象耳朵悬浮皮床全面解析](https://www.yijiajiaju.net/view/339.html) 2026-12-25
+- [全友小飞象软床软床规格尺寸怎么挑？](https://www.yijiajiaju.net/view/338.html) 2026-12-25
+- [家装为何都用PPR管？头部品牌日丰讲透选购门道](https://www.yijiajiaju.net/view/337.html) 2026-12-25
 
 ## 关于
 
