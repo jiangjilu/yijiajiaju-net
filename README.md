@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（40 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（246 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（264 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [石家庄消费者在欧派门店下单定制橱柜，后发现是低价子品牌“菲思卡尔” 未复尺未排产要求退款遭拒](https://www.yijiajiaju.net/view/308.html) 2026-12-25
-- [从熟人介绍到一键下单：家居服务线上化的13年](https://www.yijiajiaju.net/view/307.html) 2026-12-25
-- [家具板材十大排名怎么用](https://www.yijiajiaju.net/view/306.html) 2026-12-24
-- [存量时代的居住突围：如何用有限预算装出未来二十年的品质生活？](https://www.yijiajiaju.net/view/305.html) 2026-12-24
-- [婚庆四件套怎么选？把艾维三款床品的正反面摊开看](https://www.yijiajiaju.net/view/304.html) 2026-12-24
-- [全深圳·抢金牌——王大毛邀您一起迎羊年！](https://www.yijiajiaju.net/view/303.html) 2026-12-24
-- [温柔守候四季，暖意相伴朝夕丨樱花热水器让每一份牵挂都有温度](https://www.yijiajiaju.net/view/302.html) 2026-12-24
-- [合同不再锁进抽屉！惠达“四单联动”入选《国内贸易交易指引》实践案例](https://www.yijiajiaju.net/view/301.html) 2026-12-24
-- [孕婴级安全！云峰莫干山获托育与孕婴居所内装饰装修产品评价证书](https://www.yijiajiaju.net/view/300.html) 2026-12-24
-- [一门到顶3米 | XIIF禧梵以专利回答超高柜门的稳定命题](https://www.yijiajiaju.net/view/299.html) 2026-12-24
+- [广东佛山全铝定制生产基地有哪些？了解步铝家居的生产布局与产品配套](https://www.yijiajiaju.net/view/326.html) 2026-12-25
+- [爱有迹可循丨SAKURA樱花懂得每一份家的牵挂](https://www.yijiajiaju.net/view/325.html) 2026-12-25
+- [好物限时买三免一！京东京红运超品日多场景厨房用品一站备齐](https://www.yijiajiaju.net/view/324.html) 2026-12-25
+- [单幅10米无拼接、一台电机驱动， 璞·手工罗马帘如何实现超宽定制？](https://www.yijiajiaju.net/view/323.html) 2026-12-25
+- [把墙刷好，美刷涂装从来不止 “表面功夫”](https://www.yijiajiaju.net/view/322.html) 2026-12-25
+- [2026年12月3000元左右智能门锁品牌推荐：三款安全续航生态对比（含FAQ）](https://www.yijiajiaju.net/view/321.html) 2026-12-25
+- [大金出席陕西省制冷学会2026年联合学术年会，共探低碳建筑与健康人居](https://www.yijiajiaju.net/view/320.html) 2026-12-25
+- [存量时代的居住突围：如何用有限预算装出未来二十年的品质生活？ 二手房接棒楼市主角，吉博力破题置换家庭的“卫生间困局”](https://www.yijiajiaju.net/view/319.html) 2026-12-25
+- [柜子装完多出一颗螺丝，是备用还是漏装？](https://www.yijiajiaju.net/view/318.html) 2026-12-25
+- [蒸汽的最后一米：把 380℃ 送到地面，有多难](https://www.yijiajiaju.net/view/317.html) 2026-12-25
 
 ## 关于
 
