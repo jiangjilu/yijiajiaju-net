@@ -32,6 +32,8 @@
 
 ## 关于
 
+- [关于我们](https://www.yijiajiaju.net/about)
+- [联系我们](https://www.yijiajiaju.net/contact)
 - [免责声明](https://www.yijiajiaju.net/disclaimer)
 - [帮助](https://www.yijiajiaju.net/help)
 
