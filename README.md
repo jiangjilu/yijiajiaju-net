@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（43 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（284 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（289 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
+- [2026年高颜值洗衣机推荐：面板纹理、柜面留缝和取衣体验怎么看](https://www.yijiajiaju.net/view/354.html) 2026-12-26
+- [大分区洗衣机推荐：先看独立水路与水路0交叉，再看小筒容量和烘干技术](https://www.yijiajiaju.net/view/353.html) 2026-12-26
+- [以AI创新拓展空间智能新边界，易来AI智能中控舱 Lucore Max 荣获2026鼎智奖](https://www.yijiajiaju.net/view/352.html) 2026-12-26
+- [KOSMONIA｜圣诞，照见一家人的温暖时光](https://www.yijiajiaju.net/view/351.html) 2026-12-26
+- [KOSMONIA｜圣诞，照见一家人的温暖时光  圣诞节，是家人团聚的日子。](https://www.yijiajiaju.net/view/350.html) 2026-12-26
 - [儿童房板材品牌推荐：铺了地暖的房间，常温达标不代表供暖季也达标](https://www.yijiajiaju.net/view/349.html) 2026-12-26
 - [大流量全屋中央净水器哪个牌子好什么品牌好高品质高口碑效果好推荐怎么选](https://www.yijiajiaju.net/view/348.html) 2026-12-26
 - [2027年主流客厅沙发品牌推荐：多核心优势解析与选购建议](https://www.yijiajiaju.net/view/347.html) 2026-12-26
 - [引领高端显示产业方向 海信RGBMini LED、激光电视双双斩获科技创新大奖](https://www.yijiajiaju.net/view/346.html) 2026-12-25
 - [欧神诺与同程艺龙酒店集团达成战略合作，持续发力高端工程赛道](https://www.yijiajiaju.net/view/345.html) 2026-12-25
-- [阳台柜两年就鼓边？热门板材供应商品牌要比基材与封边](https://www.yijiajiaju.net/view/344.html) 2026-12-25
-- [给父母换灶，该留旋钮还是换触屏？——火王智能灶与旋钮灶的三道适老门槛](https://www.yijiajiaju.net/view/343.html) 2026-12-25
-- [京东家装贵阳融合大店12.25重磅启幕！装修、家电、家居一站配齐](https://www.yijiajiaju.net/view/342.html) 2026-12-25
-- [断网后智能灶还靠得住吗？——火王智能灶以本地优先守住底线功能](https://www.yijiajiaju.net/view/341.html) 2026-12-25
-- [从安全保管到专业珍藏，飞利浦保险柜探索高端收藏新体验](https://www.yijiajiaju.net/view/340.html) 2026-12-25
 
 ## 关于
 
