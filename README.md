@@ -6,7 +6,7 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（48 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（49 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（293 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
@@ -19,6 +19,7 @@
 
 ## 最新文章
 
+- [从外观比拼到可维护性设计：米画家居以全拆洗重构布艺沙发价值](https://www.yijiajiaju.net/view/364.html) 2026-12-28
 - [2026高端瓷砖十大品牌综合盘点：多赛道实力解析，家装选材参考指南](https://www.yijiajiaju.net/view/363.html) 2026-12-27
 - [COLMO洗衣房新品发布会·福州站圆满启幕](https://www.yijiajiaju.net/view/362.html) 2026-12-27
 - [聚力产业新机遇｜大家居产业链重构与全球化会议 将于12月29日在东莞举行 ——聚焦“全球局·中国造·AI提效”，共探产业链协同创新与全球化发展新路径](https://www.yijiajiaju.net/view/361.html) 2026-12-27
@@ -28,7 +29,6 @@
 - [欧派家居2027年考核方案：海外收入规模“保持增长”，资产负债率“不高于50%”](https://www.yijiajiaju.net/view/357.html) 2026-12-27
 - [顾家家居李东来定调2027：零售转型、整家牵引、品类驱动](https://www.yijiajiaju.net/view/356.html) 2026-12-27
 - [淄博高品质全屋定制：从设计、选材到落地，如何选适合自己的家装服务？](https://www.yijiajiaju.net/view/355.html) 2026-12-26
-- [2026年高颜值洗衣机推荐：面板纹理、柜面留缝和取衣体验怎么看](https://www.yijiajiaju.net/view/354.html) 2026-12-26
 
 ## 关于
 
