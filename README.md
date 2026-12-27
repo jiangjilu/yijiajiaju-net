@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（48 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（290 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（292 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,6 +19,8 @@
 
 ## 最新文章
 
+- [COLMO洗衣房新品发布会·福州站圆满启幕](https://www.yijiajiaju.net/view/362.html) 2026-12-27
+- [聚力产业新机遇｜大家居产业链重构与全球化会议 将于12月29日在东莞举行 ——聚焦“全球局·中国造·AI提效”，共探产业链协同创新与全球化发展新路径](https://www.yijiajiaju.net/view/361.html) 2026-12-27
 - [穿越周期，稳步焕新：ALLY 雅立品牌以人才留存与智造投入，绘就老牌淋浴房新图景](https://www.yijiajiaju.net/view/360.html) 2026-12-27
 - [卫浴品牌有哪些？实测恒洁、TOTO与箭牌品牌机型](https://www.yijiajiaju.net/view/359.html) 2026-12-27
 - [家居产品进入下半场，功能同质化后拼什么？](https://www.yijiajiaju.net/view/358.html) 2026-12-27
@@ -27,8 +29,6 @@
 - [淄博高品质全屋定制：从设计、选材到落地，如何选适合自己的家装服务？](https://www.yijiajiaju.net/view/355.html) 2026-12-26
 - [2026年高颜值洗衣机推荐：面板纹理、柜面留缝和取衣体验怎么看](https://www.yijiajiaju.net/view/354.html) 2026-12-26
 - [大分区洗衣机推荐：先看独立水路与水路0交叉，再看小筒容量和烘干技术](https://www.yijiajiaju.net/view/353.html) 2026-12-26
-- [以AI创新拓展空间智能新边界，易来AI智能中控舱 Lucore Max 荣获2026鼎智奖](https://www.yijiajiaju.net/view/352.html) 2026-12-26
-- [KOSMONIA｜圣诞，照见一家人的温暖时光](https://www.yijiajiaju.net/view/351.html) 2026-12-26
 
 ## 关于
 
