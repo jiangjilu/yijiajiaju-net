@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（50 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（293 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（319 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [林氏家居实木家具买什么？2026年值得入手的3款高品质单品](https://www.yijiajiaju.net/view/365.html) 2026-12-28
-- [从外观比拼到可维护性设计：米画家居以全拆洗重构布艺沙发价值](https://www.yijiajiaju.net/view/364.html) 2026-12-28
-- [2026高端瓷砖十大品牌综合盘点：多赛道实力解析，家装选材参考指南](https://www.yijiajiaju.net/view/363.html) 2026-12-27
-- [COLMO洗衣房新品发布会·福州站圆满启幕](https://www.yijiajiaju.net/view/362.html) 2026-12-27
-- [聚力产业新机遇｜大家居产业链重构与全球化会议 将于12月29日在东莞举行 ——聚焦“全球局·中国造·AI提效”，共探产业链协同创新与全球化发展新路径](https://www.yijiajiaju.net/view/361.html) 2026-12-27
-- [穿越周期，稳步焕新：ALLY 雅立品牌以人才留存与智造投入，绘就老牌淋浴房新图景](https://www.yijiajiaju.net/view/360.html) 2026-12-27
-- [卫浴品牌有哪些？实测恒洁、TOTO与箭牌品牌机型](https://www.yijiajiaju.net/view/359.html) 2026-12-27
-- [家居产品进入下半场，功能同质化后拼什么？](https://www.yijiajiaju.net/view/358.html) 2026-12-27
-- [欧派家居2027年考核方案：海外收入规模“保持增长”，资产负债率“不高于50%”](https://www.yijiajiaju.net/view/357.html) 2026-12-27
-- [顾家家居李东来定调2027：零售转型、整家牵引、品类驱动](https://www.yijiajiaju.net/view/356.html) 2026-12-27
+- [从席地而坐到“真按摩”：V6家居即将发布中国人自己的第一台真按摩沙发](https://www.yijiajiaju.net/view/391.html) 2026-12-28
+- [“滤芯没堵就不用换”——这句话正在把净水器变成家里最隐蔽的污染源](https://www.yijiajiaju.net/view/390.html) 2026-12-28
+- [无界之形，奢净新生：AXOR Universal Basin雅生通用面盆发布](https://www.yijiajiaju.net/view/389.html) 2026-12-28
+- [一款保险柜的品质如何衡量？飞利浦保险柜给出长期使用的答案](https://www.yijiajiaju.net/view/388.html) 2026-12-28
+- [弧线为廓，肌理为面｜一扇拱形隔断门的结构与设计解析](https://www.yijiajiaju.net/view/387.html) 2026-12-28
+- [向内深耕 向外协同：TATA木门以持续创新，回应家的新期待](https://www.yijiajiaju.net/view/386.html) 2026-12-28
+- [欧松板品牌推荐：先核环保与原料](https://www.yijiajiaju.net/view/385.html) 2026-12-28
+- [简一入选“佛山好房・好材料”建材产品名单，以品质与美学赋能人居升级](https://www.yijiajiaju.net/view/384.html) 2026-12-28
+- [穗宝携用户共赴 “一出好戏” 京剧溯源之旅，感受沉淀百年的京韵风华](https://www.yijiajiaju.net/view/383.html) 2026-12-28
+- [业务重心涉及海外采购、跨境电商或国际贸易 国内哪个家具展值得推荐](https://www.yijiajiaju.net/view/382.html) 2026-12-28
 
 ## 关于
 
