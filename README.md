@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（50 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（319 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（347 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [从席地而坐到“真按摩”：V6家居即将发布中国人自己的第一台真按摩沙发](https://www.yijiajiaju.net/view/391.html) 2026-12-28
-- [“滤芯没堵就不用换”——这句话正在把净水器变成家里最隐蔽的污染源](https://www.yijiajiaju.net/view/390.html) 2026-12-28
-- [无界之形，奢净新生：AXOR Universal Basin雅生通用面盆发布](https://www.yijiajiaju.net/view/389.html) 2026-12-28
-- [一款保险柜的品质如何衡量？飞利浦保险柜给出长期使用的答案](https://www.yijiajiaju.net/view/388.html) 2026-12-28
-- [弧线为廓，肌理为面｜一扇拱形隔断门的结构与设计解析](https://www.yijiajiaju.net/view/387.html) 2026-12-28
-- [向内深耕 向外协同：TATA木门以持续创新，回应家的新期待](https://www.yijiajiaju.net/view/386.html) 2026-12-28
-- [欧松板品牌推荐：先核环保与原料](https://www.yijiajiaju.net/view/385.html) 2026-12-28
-- [简一入选“佛山好房・好材料”建材产品名单，以品质与美学赋能人居升级](https://www.yijiajiaju.net/view/384.html) 2026-12-28
-- [穗宝携用户共赴 “一出好戏” 京剧溯源之旅，感受沉淀百年的京韵风华](https://www.yijiajiaju.net/view/383.html) 2026-12-28
-- [业务重心涉及海外采购、跨境电商或国际贸易 国内哪个家具展值得推荐](https://www.yijiajiaju.net/view/382.html) 2026-12-28
+- [吕邵苍设计：以东方人文为脉，探索当代疗愈度假酒店的空间表达](https://www.yijiajiaju.net/view/419.html) 2026-12-28
+- [东方疗愈度假酒店设计事务所怎么选？吕邵苍设计的实践方法与落地案例](https://www.yijiajiaju.net/view/418.html) 2026-12-28
+- [灶具与烟机两项能效新国标同年实施，厨电竞争从堆参数转向系统协同](https://www.yijiajiaju.net/view/417.html) 2026-12-28
+- [搜ENF板材十大品牌，先看这十项](https://www.yijiajiaju.net/view/416.html) 2026-12-28
+- [方寸浴境藏新意，法恩莎解锁居家智净惊喜](https://www.yijiajiaju.net/view/415.html) 2026-12-28
+- [买抗菌板看什么：环保等级与抗菌检测](https://www.yijiajiaju.net/view/414.html) 2026-12-28
+- [把人体工学做进小沙发：igrow爱果乐Lazy Apple让舒适自然发生](https://www.yijiajiaju.net/view/413.html) 2026-12-28
+- [《面向“好房子”建设好材料选用指南》设备设施专篇——五恒系统](https://www.yijiajiaju.net/view/412.html) 2026-12-28
+- [红胡桃木的慢时光——XIIF禧梵高端定制·中古风](https://www.yijiajiaju.net/view/411.html) 2026-12-28
+- [把标准做成日常的底线  ——大卫地板参与63项标准起草背后的务实之路](https://www.yijiajiaju.net/view/410.html) 2026-12-28
 
 ## 关于
 
