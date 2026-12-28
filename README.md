@@ -6,7 +6,7 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（50 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（54 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（347 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
+- [从地板到存储测试：爱丽家居近6亿元现金跨界，标的八成收入来自单一客户](https://www.yijiajiaju.net/view/423.html) 2026-12-29
+- [售后好的板材品牌怎么选](https://www.yijiajiaju.net/view/422.html) 2026-12-29
+- [2026华腾杯地板影响力十大品牌发布-地板十大品牌有哪些？](https://www.yijiajiaju.net/view/421.html) 2026-12-29
+- [2026年木门十大品牌推荐-华腾杯木门十大品牌榜单公布](https://www.yijiajiaju.net/view/420.html) 2026-12-29
 - [吕邵苍设计：以东方人文为脉，探索当代疗愈度假酒店的空间表达](https://www.yijiajiaju.net/view/419.html) 2026-12-28
 - [东方疗愈度假酒店设计事务所怎么选？吕邵苍设计的实践方法与落地案例](https://www.yijiajiaju.net/view/418.html) 2026-12-28
 - [灶具与烟机两项能效新国标同年实施，厨电竞争从堆参数转向系统协同](https://www.yijiajiaju.net/view/417.html) 2026-12-28
 - [搜ENF板材十大品牌，先看这十项](https://www.yijiajiaju.net/view/416.html) 2026-12-28
 - [方寸浴境藏新意，法恩莎解锁居家智净惊喜](https://www.yijiajiaju.net/view/415.html) 2026-12-28
 - [买抗菌板看什么：环保等级与抗菌检测](https://www.yijiajiaju.net/view/414.html) 2026-12-28
-- [把人体工学做进小沙发：igrow爱果乐Lazy Apple让舒适自然发生](https://www.yijiajiaju.net/view/413.html) 2026-12-28
-- [《面向“好房子”建设好材料选用指南》设备设施专篇——五恒系统](https://www.yijiajiaju.net/view/412.html) 2026-12-28
-- [红胡桃木的慢时光——XIIF禧梵高端定制·中古风](https://www.yijiajiaju.net/view/411.html) 2026-12-28
-- [把标准做成日常的底线  ——大卫地板参与63项标准起草背后的务实之路](https://www.yijiajiaju.net/view/410.html) 2026-12-28
 
 ## 关于
 
