@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（54 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（369 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（383 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [红古轩创始人吴赤宇：技术只是信任手段，根基是长期坚守匠心](https://www.yijiajiaju.net/view/445.html) 2026-12-29
-- [新年将至，客厅、餐厅与衣柜成为家居焕新主场](https://www.yijiajiaju.net/view/444.html) 2026-12-29
-- [智造链接全球｜广州建博会外商考察团莅临普瑞特](https://www.yijiajiaju.net/view/443.html) 2026-12-29
-- [案例｜破局场地受限！普瑞特打造高效低耗无尘喷涂](https://www.yijiajiaju.net/view/442.html) 2026-12-29
-- [普瑞特｜板式家具混油工艺解析：技术壁垒与利润密码](https://www.yijiajiaju.net/view/441.html) 2026-12-29
-- [喜临门更名首年：向新而行，一家床垫企业的&quot;睡眠科技&quot;跃迁](https://www.yijiajiaju.net/view/440.html) 2026-12-29
-- [惠达卫浴2027：用长期主义打一场存量深耕战](https://www.yijiajiaju.net/view/439.html) 2026-12-29
-- [陕西赛区｜三秦入冬，水管要过几道关？](https://www.yijiajiaju.net/view/438.html) 2026-12-29
-- [林内携手《温暖的客栈》以“有温度的科技”陪伴快意生活](https://www.yijiajiaju.net/view/437.html) 2026-12-29
-- [智能锁的隐形门槛：“&#34;能用&#34;和&#34;好用&#34;之间，差的是整条供应链](https://www.yijiajiaju.net/view/436.html) 2026-12-29
+- [《面向“好房子”建设好材料选用指南》设备设施专篇——智能一体式坐便器（R8）](https://www.yijiajiaju.net/view/459.html) 2026-12-29
+- [年年红金典陈筱英：品牌向新，不必在传承与创新之间二选一](https://www.yijiajiaju.net/view/458.html) 2026-12-29
+- [李忠信红木董事长李忠信：红木厂家与经销商，如何从博弈走向共赢](https://www.yijiajiaju.net/view/457.html) 2026-12-29
+- [年年红金典2026：双线共生，向新而行](https://www.yijiajiaju.net/view/456.html) 2026-12-29
+- [国内排名前几的空调，先把质量和核心技术看明白](https://www.yijiajiaju.net/view/455.html) 2026-12-29
+- [从多口之家到新婚小家，海尔云溪CP筒桌面双筒洗衣机叠搭方案与性能实测](https://www.yijiajiaju.net/view/454.html) 2026-12-29
+- [深浅内衣分筒洗怎么选？桌面洗衣机分区洗护方案对比与推荐](https://www.yijiajiaju.net/view/453.html) 2026-12-29
+- [四十载恒温相伴：阿里斯顿实力派TDR与TB电热水器新品上市](https://www.yijiajiaju.net/view/452.html) 2026-12-29
+- [管线乱、信号跳怎么办？公元优家“三系九型”线缆给出家装隐蔽工程正解](https://www.yijiajiaju.net/view/451.html) 2026-12-29
+- [2027年品牌45周年如何干？直面存量市场变局，惠达卫浴给出答案！](https://www.yijiajiaju.net/view/450.html) 2026-12-29
 
 ## 关于
 
