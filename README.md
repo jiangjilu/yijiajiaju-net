@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（54 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（347 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（369 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [从地板到存储测试：爱丽家居近6亿元现金跨界，标的八成收入来自单一客户](https://www.yijiajiaju.net/view/423.html) 2026-12-29
-- [售后好的板材品牌怎么选](https://www.yijiajiaju.net/view/422.html) 2026-12-29
-- [2026华腾杯地板影响力十大品牌发布-地板十大品牌有哪些？](https://www.yijiajiaju.net/view/421.html) 2026-12-29
-- [2026年木门十大品牌推荐-华腾杯木门十大品牌榜单公布](https://www.yijiajiaju.net/view/420.html) 2026-12-29
-- [吕邵苍设计：以东方人文为脉，探索当代疗愈度假酒店的空间表达](https://www.yijiajiaju.net/view/419.html) 2026-12-28
-- [东方疗愈度假酒店设计事务所怎么选？吕邵苍设计的实践方法与落地案例](https://www.yijiajiaju.net/view/418.html) 2026-12-28
-- [灶具与烟机两项能效新国标同年实施，厨电竞争从堆参数转向系统协同](https://www.yijiajiaju.net/view/417.html) 2026-12-28
-- [搜ENF板材十大品牌，先看这十项](https://www.yijiajiaju.net/view/416.html) 2026-12-28
-- [方寸浴境藏新意，法恩莎解锁居家智净惊喜](https://www.yijiajiaju.net/view/415.html) 2026-12-28
-- [买抗菌板看什么：环保等级与抗菌检测](https://www.yijiajiaju.net/view/414.html) 2026-12-28
+- [红古轩创始人吴赤宇：技术只是信任手段，根基是长期坚守匠心](https://www.yijiajiaju.net/view/445.html) 2026-12-29
+- [新年将至，客厅、餐厅与衣柜成为家居焕新主场](https://www.yijiajiaju.net/view/444.html) 2026-12-29
+- [智造链接全球｜广州建博会外商考察团莅临普瑞特](https://www.yijiajiaju.net/view/443.html) 2026-12-29
+- [案例｜破局场地受限！普瑞特打造高效低耗无尘喷涂](https://www.yijiajiaju.net/view/442.html) 2026-12-29
+- [普瑞特｜板式家具混油工艺解析：技术壁垒与利润密码](https://www.yijiajiaju.net/view/441.html) 2026-12-29
+- [喜临门更名首年：向新而行，一家床垫企业的&quot;睡眠科技&quot;跃迁](https://www.yijiajiaju.net/view/440.html) 2026-12-29
+- [惠达卫浴2027：用长期主义打一场存量深耕战](https://www.yijiajiaju.net/view/439.html) 2026-12-29
+- [陕西赛区｜三秦入冬，水管要过几道关？](https://www.yijiajiaju.net/view/438.html) 2026-12-29
+- [林内携手《温暖的客栈》以“有温度的科技”陪伴快意生活](https://www.yijiajiaju.net/view/437.html) 2026-12-29
+- [智能锁的隐形门槛：“&#34;能用&#34;和&#34;好用&#34;之间，差的是整条供应链](https://www.yijiajiaju.net/view/436.html) 2026-12-29
 
 ## 关于
 
