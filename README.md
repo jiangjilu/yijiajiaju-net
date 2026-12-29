@@ -6,7 +6,7 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（54 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（55 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（383 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
@@ -19,6 +19,7 @@
 
 ## 最新文章
 
+- [卫生间瓷砖哪家好：冠珠等四个主流品牌横向对比](https://www.yijiajiaju.net/view/460.html) 2026-12-30
 - [《面向“好房子”建设好材料选用指南》设备设施专篇——智能一体式坐便器（R8）](https://www.yijiajiaju.net/view/459.html) 2026-12-29
 - [年年红金典陈筱英：品牌向新，不必在传承与创新之间二选一](https://www.yijiajiaju.net/view/458.html) 2026-12-29
 - [李忠信红木董事长李忠信：红木厂家与经销商，如何从博弈走向共赢](https://www.yijiajiaju.net/view/457.html) 2026-12-29
@@ -28,7 +29,6 @@
 - [深浅内衣分筒洗怎么选？桌面洗衣机分区洗护方案对比与推荐](https://www.yijiajiaju.net/view/453.html) 2026-12-29
 - [四十载恒温相伴：阿里斯顿实力派TDR与TB电热水器新品上市](https://www.yijiajiaju.net/view/452.html) 2026-12-29
 - [管线乱、信号跳怎么办？公元优家“三系九型”线缆给出家装隐蔽工程正解](https://www.yijiajiaju.net/view/451.html) 2026-12-29
-- [2027年品牌45周年如何干？直面存量市场变局，惠达卫浴给出答案！](https://www.yijiajiaju.net/view/450.html) 2026-12-29
 
 ## 关于
 
