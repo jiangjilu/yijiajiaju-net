@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（55 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（384 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（402 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [一物一境·整家共生 全案生态协同发展交流会在卡琳家具举行](https://www.yijiajiaju.net/view/461.html) 2026-12-30
-- [卫生间瓷砖哪家好：冠珠等四个主流品牌横向对比](https://www.yijiajiaju.net/view/460.html) 2026-12-30
-- [《面向“好房子”建设好材料选用指南》设备设施专篇——智能一体式坐便器（R8）](https://www.yijiajiaju.net/view/459.html) 2026-12-29
-- [年年红金典陈筱英：品牌向新，不必在传承与创新之间二选一](https://www.yijiajiaju.net/view/458.html) 2026-12-29
-- [李忠信红木董事长李忠信：红木厂家与经销商，如何从博弈走向共赢](https://www.yijiajiaju.net/view/457.html) 2026-12-29
-- [年年红金典2026：双线共生，向新而行](https://www.yijiajiaju.net/view/456.html) 2026-12-29
-- [国内排名前几的空调，先把质量和核心技术看明白](https://www.yijiajiaju.net/view/455.html) 2026-12-29
-- [从多口之家到新婚小家，海尔云溪CP筒桌面双筒洗衣机叠搭方案与性能实测](https://www.yijiajiaju.net/view/454.html) 2026-12-29
-- [深浅内衣分筒洗怎么选？桌面洗衣机分区洗护方案对比与推荐](https://www.yijiajiaju.net/view/453.html) 2026-12-29
-- [四十载恒温相伴：阿里斯顿实力派TDR与TB电热水器新品上市](https://www.yijiajiaju.net/view/452.html) 2026-12-29
+- [2026中式高定家居卓越品牌：追求中式高定，这份品牌参考值得看](https://www.yijiajiaju.net/view/479.html) 2026-12-30
+- [广东省装饰行业女企业家俱乐部2027迎新晚宴在深圳举行](https://www.yijiajiaju.net/view/478.html) 2026-12-30
+- [千年舟泰岩板的适用空间与选购边界](https://www.yijiajiaju.net/view/477.html) 2026-12-30
+- [2026年佛山旧房翻新装修公司推荐：三家品牌改造方式、施工与交付服务测评](https://www.yijiajiaju.net/view/476.html) 2026-12-30
+- [颜值与实用兼备，安华卫浴理想集系列浴室柜全新登场](https://www.yijiajiaju.net/view/475.html) 2026-12-30
+- [震旦家具：律所办公室怎么平衡秩序与效率？](https://www.yijiajiaju.net/view/474.html) 2026-12-30
+- [米纳威：让工业资源转化为新材料，探索绿色建材的创新发展路径](https://www.yijiajiaju.net/view/473.html) 2026-12-30
+- [米纳威：以矿物纤维材料创新，探索无机防火板的多元应用价值](https://www.yijiajiaju.net/view/472.html) 2026-12-30
+- [金牌厨柜大东明鸿发居答谢盛典：歌手王大毛亲临，终身免费保养服务重磅发布！](https://www.yijiajiaju.net/view/471.html) 2026-12-30
+- [睡眠、卫浴与软装，新年焕新指向日常居住的舒适体验](https://www.yijiajiaju.net/view/470.html) 2026-12-30
 
 ## 关于
 
