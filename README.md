@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（55 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（402 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（416 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [2026中式高定家居卓越品牌：追求中式高定，这份品牌参考值得看](https://www.yijiajiaju.net/view/479.html) 2026-12-30
-- [广东省装饰行业女企业家俱乐部2027迎新晚宴在深圳举行](https://www.yijiajiaju.net/view/478.html) 2026-12-30
-- [千年舟泰岩板的适用空间与选购边界](https://www.yijiajiaju.net/view/477.html) 2026-12-30
-- [2026年佛山旧房翻新装修公司推荐：三家品牌改造方式、施工与交付服务测评](https://www.yijiajiaju.net/view/476.html) 2026-12-30
-- [颜值与实用兼备，安华卫浴理想集系列浴室柜全新登场](https://www.yijiajiaju.net/view/475.html) 2026-12-30
-- [震旦家具：律所办公室怎么平衡秩序与效率？](https://www.yijiajiaju.net/view/474.html) 2026-12-30
-- [米纳威：让工业资源转化为新材料，探索绿色建材的创新发展路径](https://www.yijiajiaju.net/view/473.html) 2026-12-30
-- [米纳威：以矿物纤维材料创新，探索无机防火板的多元应用价值](https://www.yijiajiaju.net/view/472.html) 2026-12-30
-- [金牌厨柜大东明鸿发居答谢盛典：歌手王大毛亲临，终身免费保养服务重磅发布！](https://www.yijiajiaju.net/view/471.html) 2026-12-30
-- [睡眠、卫浴与软装，新年焕新指向日常居住的舒适体验](https://www.yijiajiaju.net/view/470.html) 2026-12-30
+- [“屏是入口不是摆设”：白皮书划出的品类边界，帮消费者分清真智能灶与伪智能灶](https://www.yijiajiaju.net/view/493.html) 2026-12-30
+- [宇曼家居荣获“2026家居行业价值100公司”](https://www.yijiajiaju.net/view/492.html) 2026-12-30
+- [“2026家居行业价值100公司”榜单正式发布！](https://www.yijiajiaju.net/view/491.html) 2026-12-30
+- [冠珠瓷砖100个名人的家|演员张集骏的新家：E人霸总与意式风可太搭了](https://www.yijiajiaju.net/view/490.html) 2026-12-30
+- [春天高端全铝系统门，兼顾颜值和安防，大宅入户优选](https://www.yijiajiaju.net/view/489.html) 2026-12-30
+- [美缝「0级耐黄变」到底是什么意思？这桶彩砂把答案写在了缝里](https://www.yijiajiaju.net/view/488.html) 2026-12-30
+- [华彩国际色彩中心上海首店启幕 中国自主涂料品牌加速全国市场布局](https://www.yijiajiaju.net/view/487.html) 2026-12-30
+- [六款新品焕新产品矩阵，飞利浦保险柜2026年持续拓展国内外市场](https://www.yijiajiaju.net/view/486.html) 2026-12-30
+- [十年透明制造立标杆，顾家家居让“健康舒适好睡眠”看得见、验得真](https://www.yijiajiaju.net/view/485.html) 2026-12-30
+- [蒸汽洗地机开始比「度数」，用户真正该看到温度落在哪个测点](https://www.yijiajiaju.net/view/484.html) 2026-12-30
 
 ## 关于
 
