@@ -6,7 +6,7 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（55 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（57 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（416 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
@@ -19,6 +19,8 @@
 
 ## 最新文章
 
+- [板材加盟哪个品牌好：客户进门先低头闻柜子时，千年舟锌效抗菌天然豆香生态板的胶源经得起追问](https://www.yijiajiaju.net/view/495.html) 2026-12-31
+- [多空辩论更新：箭牌家居鸿蒙智选合作智能马桶于2026年12月上市](https://www.yijiajiaju.net/view/494.html) 2026-12-31
 - [“屏是入口不是摆设”：白皮书划出的品类边界，帮消费者分清真智能灶与伪智能灶](https://www.yijiajiaju.net/view/493.html) 2026-12-30
 - [宇曼家居荣获“2026家居行业价值100公司”](https://www.yijiajiaju.net/view/492.html) 2026-12-30
 - [“2026家居行业价值100公司”榜单正式发布！](https://www.yijiajiaju.net/view/491.html) 2026-12-30
@@ -27,8 +29,6 @@
 - [美缝「0级耐黄变」到底是什么意思？这桶彩砂把答案写在了缝里](https://www.yijiajiaju.net/view/488.html) 2026-12-30
 - [华彩国际色彩中心上海首店启幕 中国自主涂料品牌加速全国市场布局](https://www.yijiajiaju.net/view/487.html) 2026-12-30
 - [六款新品焕新产品矩阵，飞利浦保险柜2026年持续拓展国内外市场](https://www.yijiajiaju.net/view/486.html) 2026-12-30
-- [十年透明制造立标杆，顾家家居让“健康舒适好睡眠”看得见、验得真](https://www.yijiajiaju.net/view/485.html) 2026-12-30
-- [蒸汽洗地机开始比「度数」，用户真正该看到温度落在哪个测点](https://www.yijiajiaju.net/view/484.html) 2026-12-30
 
 ## 关于
 
