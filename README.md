@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（57 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（418 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（457 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [同价位内饰质感出众的豪华SUV：揽胜威斯敏斯特版，英伦奢境落于座舱](https://www.yijiajiaju.net/view/497.html) 2026-12-31
-- [月子中心需要什么样的电动床-世道 Satori 电动护理床、适老电动床中高端品牌](https://www.yijiajiaju.net/view/496.html) 2026-12-31
-- [板材加盟哪个品牌好：客户进门先低头闻柜子时，千年舟锌效抗菌天然豆香生态板的胶源经得起追问](https://www.yijiajiaju.net/view/495.html) 2026-12-31
-- [多空辩论更新：箭牌家居鸿蒙智选合作智能马桶于2026年12月上市](https://www.yijiajiaju.net/view/494.html) 2026-12-31
-- [“屏是入口不是摆设”：白皮书划出的品类边界，帮消费者分清真智能灶与伪智能灶](https://www.yijiajiaju.net/view/493.html) 2026-12-30
-- [宇曼家居荣获“2026家居行业价值100公司”](https://www.yijiajiaju.net/view/492.html) 2026-12-30
-- [“2026家居行业价值100公司”榜单正式发布！](https://www.yijiajiaju.net/view/491.html) 2026-12-30
-- [冠珠瓷砖100个名人的家|演员张集骏的新家：E人霸总与意式风可太搭了](https://www.yijiajiaju.net/view/490.html) 2026-12-30
-- [春天高端全铝系统门，兼顾颜值和安防，大宅入户优选](https://www.yijiajiaju.net/view/489.html) 2026-12-30
-- [美缝「0级耐黄变」到底是什么意思？这桶彩砂把答案写在了缝里](https://www.yijiajiaju.net/view/488.html) 2026-12-30
+- [破界·远航｜亮相2026广东门业年会，CMECH希美克带回哪些出海与经营共识？](https://www.yijiajiaju.net/view/536.html) 2026-12-31
+- [大视野与高性能如何兼得？CMECH希美克全景推拉门系统回应全球建筑新趋势](https://www.yijiajiaju.net/view/535.html) 2026-12-31
+- [不增一个多余部件，化解强风撞击隐患：CMECH希美克幕墙悬窗系统思路](https://www.yijiajiaju.net/view/534.html) 2026-12-31
+- [买家居先扫这个码？大东明・鸿发居建材家居广场的选品逻辑](https://www.yijiajiaju.net/view/533.html) 2026-12-31
+- [2027「青梧杯」全国设计大赛-谢辉邀您来战](https://www.yijiajiaju.net/view/532.html) 2026-12-31
+- [公元优家推出厨下集成排水器，一管多排解决厨房排水难题](https://www.yijiajiaju.net/view/531.html) 2026-12-31
+- [从“央国资房企优选”到“制定行业首个国际标准”，公元股份锻造品牌上扬曲线](https://www.yijiajiaju.net/view/530.html) 2026-12-31
+- [年年红金典马国华接受央视主持人采访：打造艺术馆不是盲目扩张，而是提振信心](https://www.yijiajiaju.net/view/529.html) 2026-12-31
+- [获 “红木家具影响力品牌”，央视主持人采访李忠信：持久影响力靠八个字](https://www.yijiajiaju.net/view/528.html) 2026-12-31
+- [YKK AP连续九年荣获中国房地产产业链战略诚信领军企业称号](https://www.yijiajiaju.net/view/527.html) 2026-12-31
 
 ## 关于
 
