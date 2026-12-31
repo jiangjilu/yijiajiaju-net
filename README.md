@@ -6,9 +6,9 @@
 
 ## 栏目
 
-- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（57 篇）
+- [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（60 篇）
 - [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（477 篇）
-- [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
+- [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（8 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
   - [瓷砖品牌](https://www.yijiajiaju.net/list/cizhuan-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
+- [春节前家居消费指南：泛家居品牌年终盘点与下单节奏](https://www.yijiajiaju.net/view/560.html) 2027-01-01
+- [苏州意式大平层怎么选全屋定制品牌？百万预算没那味的原因](https://www.yijiajiaju.net/view/559.html) 2027-01-01
+- [大国品牌法恩莎｜圣诞佳节，以艺术卫浴敬献新岁期许](https://www.yijiajiaju.net/view/558.html) 2027-01-01
+- [佛山门窗一线品牌富轩门窗的核心发展实力](https://www.yijiajiaju.net/view/557.html) 2027-01-01
 - [租房不厨改，小户型洗碗机推荐](https://www.yijiajiaju.net/view/556.html) 2026-12-31
 - [小户型免厨改台式洗碗机怎么选](https://www.yijiajiaju.net/view/555.html) 2026-12-31
 - [海尔洗碗机：多人口家庭嵌入式选购指南](https://www.yijiajiaju.net/view/554.html) 2026-12-31
 - [海尔麦浪W5000：厨改嵌入式洗碗机优选](https://www.yijiajiaju.net/view/553.html) 2026-12-31
 - [年轻人居家健身省电大家电怎么选？Leader懒人系列值得推荐](https://www.yijiajiaju.net/view/552.html) 2026-12-31
 - [把品质生活带向城市客厅，小熊电器首家品牌旗舰店落子钟楼公园](https://www.yijiajiaju.net/view/551.html) 2026-12-31
-- [海尔洗碗机高性价比大容量推荐](https://www.yijiajiaju.net/view/550.html) 2026-12-31
-- [大家居产业链重构与全球化会议｜对话金财家居赵金才：交付是最后一道关口，也是口碑的第一句话](https://www.yijiajiaju.net/view/549.html) 2026-12-31
-- [大家居产业链重构与全球化会议｜对话华通木业王彩荣：安全是入场券，创新才是前景](https://www.yijiajiaju.net/view/548.html) 2026-12-31
-- [雄业家具获“2026红木整装定制热门品牌”，接受央视主持人采访](https://www.yijiajiaju.net/view/547.html) 2026-12-31
 
 ## 关于
 
