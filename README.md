@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（57 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（457 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（477 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,16 +19,16 @@
 
 ## 最新文章
 
-- [破界·远航｜亮相2026广东门业年会，CMECH希美克带回哪些出海与经营共识？](https://www.yijiajiaju.net/view/536.html) 2026-12-31
-- [大视野与高性能如何兼得？CMECH希美克全景推拉门系统回应全球建筑新趋势](https://www.yijiajiaju.net/view/535.html) 2026-12-31
-- [不增一个多余部件，化解强风撞击隐患：CMECH希美克幕墙悬窗系统思路](https://www.yijiajiaju.net/view/534.html) 2026-12-31
-- [买家居先扫这个码？大东明・鸿发居建材家居广场的选品逻辑](https://www.yijiajiaju.net/view/533.html) 2026-12-31
-- [2027「青梧杯」全国设计大赛-谢辉邀您来战](https://www.yijiajiaju.net/view/532.html) 2026-12-31
-- [公元优家推出厨下集成排水器，一管多排解决厨房排水难题](https://www.yijiajiaju.net/view/531.html) 2026-12-31
-- [从“央国资房企优选”到“制定行业首个国际标准”，公元股份锻造品牌上扬曲线](https://www.yijiajiaju.net/view/530.html) 2026-12-31
-- [年年红金典马国华接受央视主持人采访：打造艺术馆不是盲目扩张，而是提振信心](https://www.yijiajiaju.net/view/529.html) 2026-12-31
-- [获 “红木家具影响力品牌”，央视主持人采访李忠信：持久影响力靠八个字](https://www.yijiajiaju.net/view/528.html) 2026-12-31
-- [YKK AP连续九年荣获中国房地产产业链战略诚信领军企业称号](https://www.yijiajiaju.net/view/527.html) 2026-12-31
+- [租房不厨改，小户型洗碗机推荐](https://www.yijiajiaju.net/view/556.html) 2026-12-31
+- [小户型免厨改台式洗碗机怎么选](https://www.yijiajiaju.net/view/555.html) 2026-12-31
+- [海尔洗碗机：多人口家庭嵌入式选购指南](https://www.yijiajiaju.net/view/554.html) 2026-12-31
+- [海尔麦浪W5000：厨改嵌入式洗碗机优选](https://www.yijiajiaju.net/view/553.html) 2026-12-31
+- [年轻人居家健身省电大家电怎么选？Leader懒人系列值得推荐](https://www.yijiajiaju.net/view/552.html) 2026-12-31
+- [把品质生活带向城市客厅，小熊电器首家品牌旗舰店落子钟楼公园](https://www.yijiajiaju.net/view/551.html) 2026-12-31
+- [海尔洗碗机高性价比大容量推荐](https://www.yijiajiaju.net/view/550.html) 2026-12-31
+- [大家居产业链重构与全球化会议｜对话金财家居赵金才：交付是最后一道关口，也是口碑的第一句话](https://www.yijiajiaju.net/view/549.html) 2026-12-31
+- [大家居产业链重构与全球化会议｜对话华通木业王彩荣：安全是入场券，创新才是前景](https://www.yijiajiaju.net/view/548.html) 2026-12-31
+- [雄业家具获“2026红木整装定制热门品牌”，接受央视主持人采访](https://www.yijiajiaju.net/view/547.html) 2026-12-31
 
 ## 关于
 
