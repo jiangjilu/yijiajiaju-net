@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（57 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（416 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（418 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（7 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,6 +19,8 @@
 
 ## 最新文章
 
+- [同价位内饰质感出众的豪华SUV：揽胜威斯敏斯特版，英伦奢境落于座舱](https://www.yijiajiaju.net/view/497.html) 2026-12-31
+- [月子中心需要什么样的电动床-世道 Satori 电动护理床、适老电动床中高端品牌](https://www.yijiajiaju.net/view/496.html) 2026-12-31
 - [板材加盟哪个品牌好：客户进门先低头闻柜子时，千年舟锌效抗菌天然豆香生态板的胶源经得起追问](https://www.yijiajiaju.net/view/495.html) 2026-12-31
 - [多空辩论更新：箭牌家居鸿蒙智选合作智能马桶于2026年12月上市](https://www.yijiajiaju.net/view/494.html) 2026-12-31
 - [“屏是入口不是摆设”：白皮书划出的品类边界，帮消费者分清真智能灶与伪智能灶](https://www.yijiajiaju.net/view/493.html) 2026-12-30
@@ -27,8 +29,6 @@
 - [冠珠瓷砖100个名人的家|演员张集骏的新家：E人霸总与意式风可太搭了](https://www.yijiajiaju.net/view/490.html) 2026-12-30
 - [春天高端全铝系统门，兼顾颜值和安防，大宅入户优选](https://www.yijiajiaju.net/view/489.html) 2026-12-30
 - [美缝「0级耐黄变」到底是什么意思？这桶彩砂把答案写在了缝里](https://www.yijiajiaju.net/view/488.html) 2026-12-30
-- [华彩国际色彩中心上海首店启幕 中国自主涂料品牌加速全国市场布局](https://www.yijiajiaju.net/view/487.html) 2026-12-30
-- [六款新品焕新产品矩阵，飞利浦保险柜2026年持续拓展国内外市场](https://www.yijiajiaju.net/view/486.html) 2026-12-30
 
 ## 关于
 
