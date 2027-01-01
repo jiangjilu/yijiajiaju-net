@@ -7,12 +7,12 @@
     {
       "name": "品牌资讯",
       "url": "https://www.yijiajiaju.net/list/pinpai-zixun/",
-      "article_count": 60
+      "article_count": 63
     },
     {
       "name": "展会活动",
       "url": "https://www.yijiajiaju.net/list/zhanhui-huodong/",
-      "article_count": 479
+      "article_count": 480
     },
     {
       "name": "品牌排名",
@@ -54,6 +54,26 @@
   ],
   "latest_articles": [
     {
+      "title": "创新提质赋能人居升级 TATA木门多维创新引领家居行业高质量发展",
+      "url": "https://www.yijiajiaju.net/view/566.html",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "春节前家居消费怎么安排？泛家居品牌年终盘点这样看",
+      "url": "https://www.yijiajiaju.net/view/565.html",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "春节前家居品牌促销活动汇总：泛家居品牌年货节怎么买",
+      "url": "https://www.yijiajiaju.net/view/564.html",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "第六届“家文化中堂楹联书画展”  暨“写春联 送福字”活动亮相居然之家",
+      "url": "https://www.yijiajiaju.net/view/563.html",
+      "date": "2027-01-01"
+    },
+    {
       "title": "牢记使命和愿景，苦干实干巧干开新局   —— 2027 年元旦献词",
       "url": "https://www.yijiajiaju.net/view/562.html",
       "date": "2027-01-01"
@@ -82,26 +102,6 @@
       "title": "佛山门窗一线品牌富轩门窗的核心发展实力",
       "url": "https://www.yijiajiaju.net/view/557.html",
       "date": "2027-01-01"
-    },
-    {
-      "title": "租房不厨改，小户型洗碗机推荐",
-      "url": "https://www.yijiajiaju.net/view/556.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "小户型免厨改台式洗碗机怎么选",
-      "url": "https://www.yijiajiaju.net/view/555.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "海尔洗碗机：多人口家庭嵌入式选购指南",
-      "url": "https://www.yijiajiaju.net/view/554.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "海尔麦浪W5000：厨改嵌入式洗碗机优选",
-      "url": "https://www.yijiajiaju.net/view/553.html",
-      "date": "2026-12-31"
     }
   ],
   "pages": [
