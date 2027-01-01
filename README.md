@@ -7,7 +7,7 @@
 ## 栏目
 
 - [品牌资讯](https://www.yijiajiaju.net/list/pinpai-zixun/)（60 篇）
-- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（477 篇）
+- [展会活动](https://www.yijiajiaju.net/list/zhanhui-huodong/)（479 篇）
 - [品牌排名](https://www.yijiajiaju.net/list/pinpai-paiming/)（8 篇）
   - [全屋定制](https://www.yijiajiaju.net/list/quanwu-dingzhi/)
   - [卫浴品牌](https://www.yijiajiaju.net/list/weiyu-pinpai/)
@@ -19,6 +19,8 @@
 
 ## 最新文章
 
+- [牢记使命和愿景，苦干实干巧干开新局   —— 2027 年元旦献词](https://www.yijiajiaju.net/view/562.html) 2027-01-01
+- [蝉联“红木家具影响力品牌”，古森红木吴飞阳接受央视主持人专访：坚持长期主义，做当代中式美学家居](https://www.yijiajiaju.net/view/561.html) 2027-01-01
 - [春节前家居消费指南：泛家居品牌年终盘点与下单节奏](https://www.yijiajiaju.net/view/560.html) 2027-01-01
 - [苏州意式大平层怎么选全屋定制品牌？百万预算没那味的原因](https://www.yijiajiaju.net/view/559.html) 2027-01-01
 - [大国品牌法恩莎｜圣诞佳节，以艺术卫浴敬献新岁期许](https://www.yijiajiaju.net/view/558.html) 2027-01-01
@@ -27,8 +29,6 @@
 - [小户型免厨改台式洗碗机怎么选](https://www.yijiajiaju.net/view/555.html) 2026-12-31
 - [海尔洗碗机：多人口家庭嵌入式选购指南](https://www.yijiajiaju.net/view/554.html) 2026-12-31
 - [海尔麦浪W5000：厨改嵌入式洗碗机优选](https://www.yijiajiaju.net/view/553.html) 2026-12-31
-- [年轻人居家健身省电大家电怎么选？Leader懒人系列值得推荐](https://www.yijiajiaju.net/view/552.html) 2026-12-31
-- [把品质生活带向城市客厅，小熊电器首家品牌旗舰店落子钟楼公园](https://www.yijiajiaju.net/view/551.html) 2026-12-31
 
 ## 关于
 
